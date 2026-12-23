@@ -1,0 +1,4 @@
+tobe_route,returns,share_pct,avg_cycle_hours,asis_avg_cycle_hours_same_returns,avg_manual_touches,sla_breach_rate_pct,repeat_contact_rate_pct,avg_item_value_gbp
+Auto-approve,3146,62.92,14.08,86.67,0.0,0.51,6.74,50.59
+Manual review,1815,36.3,26.05,97.55,1.23,0.72,8.76,82.42
+Fraud escalation,39,0.78,56.46,79.28,2.46,7.69,23.08,59.11
