@@ -1,0 +1,4 @@
+scenario,benefit_realisation_pct,auto_approval_rate_pct,implementation_cost_gbp,annual_run_cost_gbp,annual_gross_benefit_gbp,year1_net_benefit_gbp,year2_net_benefit_gbp,year3_net_benefit_gbp,three_year_net_benefit_gbp,npv_3yr_gbp,irr_pct,payback_months,roi_3yr_pct,discount_rate_pct
+Conservative,75,52.9,166750,25300,90084,51272,64784,64784,14090,-17926,4.0,33.4,8.4,10
+Base,100,62.9,145000,22000,135973,93577,113973,113973,176522,119891,51.0,17.4,121.7,10
+Optimistic,115,67.9,145000,22000,165488,118665,143488,143488,260641,189267,72.5,14.2,179.8,10

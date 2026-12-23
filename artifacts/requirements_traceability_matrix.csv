@@ -1,0 +1,17 @@
+fr_id,fr_title,br_id,nfr_id,user_story_id,uat_test_case_id,kpi_id,power_automate_flow
+FR-01,Return request intake (online and in-store),BR-05,NFR-02; NFR-06,US-01; US-02,TC-01; TC-02; TC-03,KPI-04,PA-03
+FR-02,Automated eligibility validation,BR-02,NFR-01,US-03; US-04,TC-04; TC-05; TC-06,KPI-03,
+FR-03,Fraud and abuse signal evaluation,BR-04,NFR-03,US-12,TC-16,KPI-08,PA-01
+FR-04,Rules-based triage routing,BR-01; BR-02; BR-08,NFR-01,US-05; US-07,TC-07; TC-08; TC-11,KPI-01; KPI-02; KPI-03,PA-01
+FR-05,Instant refund trigger on carrier scan or drop-off,BR-01; BR-08,NFR-05,US-02; US-06,TC-03; TC-09; TC-10,KPI-01,PA-04
+FR-06,Manual review queue,BR-03,NFR-06,US-06; US-08,TC-10; TC-12,KPI-03; KPI-07,PA-01
+FR-07,Fraud escalation queue with refund hold,BR-04,NFR-03,US-12,TC-16; TC-17,KPI-08,PA-01
+FR-08,Power Automate exception task routing,BR-03,NFR-05,US-09,TC-13,KPI-07,PA-01
+FR-09,Customer milestone notifications,BR-05,NFR-06,US-04; US-14,TC-05; TC-06; TC-20,KPI-04,PA-03
+FR-10,SLA timer monitoring and breach escalation,BR-03,NFR-02,US-10,TC-14,KPI-05,PA-02
+FR-11,Agent and analyst decisions with reason codes,BR-06,NFR-04,US-08; US-12; US-13,TC-12; TC-17; TC-18,KPI-06,
+FR-12,Idempotent refund to original payment method,BR-06,NFR-05,US-06; US-13,TC-09; TC-18,KPI-06,PA-04
+FR-13,Customer self-service status tracking,BR-05,NFR-01; NFR-03,US-14,TC-20,KPI-04,
+FR-14,Immutable audit log,BR-06,NFR-03; NFR-04,US-07; US-13,TC-11; TC-19,KPI-06,
+FR-15,Daily KPI extract,BR-07,NFR-02,US-14,TC-20,KPI-01; KPI-02; KPI-03; KPI-04; KPI-05; KPI-06; KPI-07; KPI-08,PA-06
+FR-16,Integration failure retry and error queue,BR-03,NFR-02; NFR-05,US-11,TC-15,KPI-05; KPI-06,PA-05
