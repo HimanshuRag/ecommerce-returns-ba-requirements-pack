@@ -1,0 +1,5 @@
+channel,returns,asis_avg_cycle_hours,tobe_avg_cycle_hours,auto_approval_rate_pct,asis_sla_breach_rate_pct,tobe_sla_breach_rate_pct
+Online - delivered,2777,90.45,24.48,61.29,19.52,0.79
+Online - return to store,1000,89.77,11.39,65.3,19.4,0.4
+Store purchase,717,91.42,11.43,64.71,19.11,0.42
+Marketplace,506,91.55,12.27,64.62,21.34,0.59

@@ -1,0 +1,4 @@
+asis_request_type,returns,asis_avg_cycle_hours,asis_avg_touches,asis_repeat_contact_rate_pct,asis_sla_breach_rate_pct
+Order not matched,189,135.64,3.54,69.84,60.32
+Damage/fault claim without photo,382,108.95,2.55,43.46,35.86
+Standard request,4429,87.06,2.52,40.51,16.48
